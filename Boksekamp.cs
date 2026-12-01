@@ -1,4 +1,4 @@
-//Step 1: Hvor meget HP man har
+//Step 1: Bokser, HP og handling
 class Step1
 {
     static void Main()
