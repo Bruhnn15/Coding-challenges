@@ -2,7 +2,7 @@
 
 class Boksekamp
 {
-
+    //En masse strings til at definer
     static string bokser1navn = "";
     static string bokser2navn ="";
     static int bokser1_hitpoint = 100;
@@ -15,10 +15,9 @@ class Boksekamp
     static int bokserChance = 51;
     static bool bokser1Block = false;
     static bool bokser2Block = false;
-
-
     static int traekketidsekunder = 0;
 
+    //En metode til at styre hvordan attack fungere som jeg gentager
     static void Attack()
     {
     int chance = random.Next(1, 101);
@@ -85,7 +84,7 @@ class Boksekamp
     }
 
     // Du vælger om du vil angribe eller blokere
-    // Og modstanderen mister 20 HP hvis du angriber
+    // Og hvis du bloker så mister du mindre HP hvis de rammer
     static void Handling()
     {
         string handling = Console.ReadLine();
@@ -145,6 +144,7 @@ class Boksekamp
         Console.WriteLine($"Spiller 2 HP:{bokser2_hitpoint}");
         Console.WriteLine($"Runde: {rundt}");
         Console.WriteLine("==========================");
+        
         if(bokser1_tur == true)
             {
                 Console.WriteLine($"Det {bokser1navn}'s tur");
@@ -168,7 +168,7 @@ class Boksekamp
                 Console.WriteLine($"Spiller 1 vinder kampen");
                 kamp = false;
             }
-        
+        //Bestemmer hvis tur det er
         if(bokser1_tur == true)
             {
                 bokser1_tur = false;
@@ -181,7 +181,7 @@ class Boksekamp
             }
 
         
-
+        //Sætter en lille pause så det ikke kommer for hurtigt
         traekketidsekunder = 1;
 
         System.Threading.Thread.Sleep(
