@@ -1,5 +1,4 @@
 //Step 2: Bokser, HP og handling
-using System.Diagnostics;
 
 class Boksekamp
 {
@@ -9,16 +8,61 @@ class Boksekamp
     static int bokser1_hitpoint = 100;
     static int bokser2_hitpoint = 100;
     static int rundt = 1;
-    static bool bokser1_tur = false;
+    static bool bokser1_tur = true;
     static bool bokser2_tur = false;
     static bool kamp = true;
+    static Random random = new Random();
+    static int bokserChance = 51;
+    static bool bokser1Block = false;
+    static bool bokser2Block = false;
+
 
     static int traekketidsekunder = 0;
-    
+
+    static void Attack()
+    {
+    int chance = random.Next(1, 101);
+    if (chance <= bokserChance)
+    {
+        Console.WriteLine("Angrebet ramte!");
+
+        if (bokser1_tur == true)
+        {
+            if(bokser2Block == true)
+            {
+                bokser2_hitpoint -= 8;
+            }
+            else
+            {
+                bokser2_hitpoint -= 20;
+            }
         
+        }
+        else
+        {
+            if(bokser1Block == true)
+            {
+                bokser1_hitpoint -= 8;   
+            }
+            else
+            {
+                bokser1_hitpoint -= 20;   
+            }
+        }
+
+        bokser1Block = false;
+        bokser2Block = false;
+    }
+    else
+    {
+        Console.WriteLine("Du ramte forbi!");
+    }
+    }
+
+    //Du giver navn og starter kampen 
     static void Main()
     {
-    
+        
         int bokser1_hitpoint = 100;
         int bokser2_hitpoint = 100;
         Console.WriteLine("=== Bokser ===");
@@ -40,26 +84,48 @@ class Boksekamp
         Tur();
     }
 
+    // Du vælger om du vil angribe eller blokere
+    // Og modstanderen mister 20 HP hvis du angriber
     static void Handling()
     {
         string handling = Console.ReadLine();
+        
 
         if(handling == "1")
             {
                 Console.WriteLine("Du angriber");
+                
 
                 if(bokser1_tur == true)
                 {
-                    bokser2_hitpoint -= 20;
+                   Attack();
+                }
+                else if(bokser2_tur == true)
+                {
+                   Attack();
                 }
                 else
                 {
-                    bokser1_hitpoint -= 20;
+                    Console.WriteLine("Ugyldigt Valgmulighed");
+                    Handling();
                 }
             }
         else if(handling == "2")
             {
-                Console.WriteLine("Du blokere");
+               if(bokser1_tur == true)
+                {
+                    bokser1Block = true;
+                    Console.WriteLine($"{bokser1navn} blokere");
+                }
+                else if(bokser2_tur == true)
+                {
+                    bokser2Block = true;
+                    Console.WriteLine($"{bokser2navn} blokere");
+                }
+                else
+                {
+                
+                }
             }
         else
             {
@@ -69,6 +135,7 @@ class Boksekamp
         return;
     }
 
+    //Du starter kampen og så kører turen indtil en af spillerne har 0 HP
     static void Tur()
     {
         
