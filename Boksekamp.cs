@@ -13,14 +13,22 @@ class Boksekamp
     static bool kamp = true;
     static Random random = new Random();
     static int bokserChance = 51;
+    static bool knockoutbokser1 = false;
+    static bool knockoutbokser2 = false;
     static bool bokser1Block = false;
     static bool bokser2Block = false;
     static int traekketidsekunder = 0;
+
+    
+
 
     //En metode til at styre hvordan attack fungere som jeg gentager
     static void Attack()
     {
     int chance = random.Next(1, 101);
+    int damage = random.Next(15, 30);
+    int knockout = (int)(bokser1_hitpoint * 0.30);
+    int knockout2 = (int)(bokser2_hitpoint * 0.30);
     if (chance <= bokserChance)
     {
         Console.WriteLine("Angrebet ramte!");
@@ -33,7 +41,14 @@ class Boksekamp
             }
             else
             {
-                bokser2_hitpoint -= 20;
+                bokser2_hitpoint -= damage;
+                if(damage >= knockout2)
+                {
+                    knockoutbokser2 = true;
+                    Console.WriteLine("=====================");
+                    Console.WriteLine($"{bokser2navn} ER BLEVET KNOCKOUT!!!!!");
+                    Console.WriteLine("=====================");
+                }
             }
         
         }
@@ -45,7 +60,14 @@ class Boksekamp
             }
             else
             {
-                bokser1_hitpoint -= 20;   
+                bokser1_hitpoint -= damage;    
+                if(damage >= knockout)
+                {
+                    knockoutbokser1 = true;
+                    Console.WriteLine("=====================");
+                    Console.WriteLine($"{bokser1navn} ER BLEVET KNOCKOUT!!!!!");
+                    Console.WriteLine("=====================");
+                }
             }
         }
 
@@ -116,14 +138,10 @@ class Boksekamp
                     bokser1Block = true;
                     Console.WriteLine($"{bokser1navn} blokere");
                 }
-                else if(bokser2_tur == true)
+                else
                 {
                     bokser2Block = true;
                     Console.WriteLine($"{bokser2navn} blokere");
-                }
-                else
-                {
-                
                 }
             }
         else
@@ -168,30 +186,48 @@ class Boksekamp
                 Console.WriteLine($"Spiller 1 vinder kampen");
                 kamp = false;
             }
-        //Bestemmer hvis tur det er
+        //Bestemmer hvis tur det er og lad vær med at ændre det hvis der er en som er knockout
         if(bokser1_tur == true)
             {
-                bokser1_tur = false;
-                bokser2_tur = true;
+                if(knockoutbokser2 == true)
+                {
+                    bokser1_tur = true;
+                    bokser2_tur = false;
+                }
+                else
+                {
+                    bokser1_tur = false;
+                    bokser2_tur = true;
+                }
             }
         else
             {
-                bokser1_tur = true;
-                bokser2_tur = false;
+                if(knockoutbokser1 == true)
+                {
+                    bokser1_tur = false;
+                    bokser2_tur = true;
+                }
+                else
+                {
+                    bokser1_tur = true;
+                    bokser2_tur = false;
+                }
             }
-
-        
-        //Sætter en lille pause så det ikke kommer for hurtigt
-        traekketidsekunder = 1;
-
-        System.Threading.Thread.Sleep(
-        traekketidsekunder * 1000);
+        //Sætter knockout til false så de kan kæmpe igen
+        knockoutbokser1 = false;
+        knockoutbokser2 = false;
 
         rundt++;
 
         Console.WriteLine("====================");
         Console.WriteLine("    Næste rundte    ");
         Console.WriteLine("====================");
+
+        //Sætter en lille pause så det ikke kommer for hurtigt
+        traekketidsekunder = 2;
+
+        System.Threading.Thread.Sleep(
+        traekketidsekunder * 1000);
         }
     
     

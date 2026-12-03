@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram id="C5RBs43oDa-KdzZeNtuy" name="Side-1">
-    <mxGraphModel dx="1685" dy="522" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1607" dy="474" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="WIyWlLk6GJQsqaUBKTNV-0" />
         <mxCell id="WIyWlLk6GJQsqaUBKTNV-1" parent="WIyWlLk6GJQsqaUBKTNV-0" />
@@ -61,14 +61,6 @@
         <mxCell id="09bL2oviIMuYNE4HNkUO-21" parent="WIyWlLk6GJQsqaUBKTNV-1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Fortæller dit navn og hitpoint" vertex="1">
           <mxGeometry height="60" width="120" x="150.5" y="257" as="geometry" />
         </mxCell>
-        <mxCell id="09bL2oviIMuYNE4HNkUO-23" parent="WIyWlLk6GJQsqaUBKTNV-1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Fortæller at du bloker" vertex="1">
-          <mxGeometry height="60" width="120" x="301.25" y="731" as="geometry" />
-        </mxCell>
-        <mxCell id="YHI5XGM9PlB87BFGdOy--79" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="YHI5XGM9PlB87BFGdOy--78">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="205.29999999999973" y="1036" as="sourcePoint" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="_HwvskmC5715pFHza_w_-4" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="09bL2oviIMuYNE4HNkUO-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="_HwvskmC5715pFHza_w_-1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
@@ -115,47 +107,78 @@
         <mxCell id="YHI5XGM9PlB87BFGdOy--81" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="YHI5XGM9PlB87BFGdOy--78" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="YHI5XGM9PlB87BFGdOy--80">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="YHI5XGM9PlB87BFGdOy--78" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="Skad modstanderen 20 HP" vertex="1">
-          <mxGeometry height="46" width="120" x="145.25" y="1075" as="geometry" />
+        <mxCell id="YHI5XGM9PlB87BFGdOy--78" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="Træk skade fra modstander" vertex="1">
+          <mxGeometry height="46" width="120" x="145.25" y="1191" as="geometry" />
         </mxCell>
         <mxCell id="YHI5XGM9PlB87BFGdOy--82" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="YHI5XGM9PlB87BFGdOy--80" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
-          <mxGeometry relative="1" x="-0.2623" as="geometry">
+          <mxGeometry relative="1" x="-0.301" as="geometry">
             <Array as="points">
-              <mxPoint y="1185" />
+              <mxPoint y="1363.3" />
               <mxPoint y="340" />
             </Array>
             <mxPoint x="205.25" y="340" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="YHI5XGM9PlB87BFGdOy--80" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="Skift tur til modstanderen" vertex="1">
-          <mxGeometry height="40" width="120" x="145.25" y="1165" as="geometry" />
+          <mxGeometry height="40" width="120" x="145.25" y="1281" as="geometry" />
         </mxCell>
         <mxCell id="_HwvskmC5715pFHza_w_-0" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="_HwvskmC5715pFHza_w_-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="328.050048828125" y="996" as="targetPoint" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="Abg6cWPNDj2tzXurMZQ9-2" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="_HwvskmC5715pFHza_w_-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Abg6cWPNDj2tzXurMZQ9-1">
+          <mxGeometry relative="1" x="-0.1676" as="geometry">
+            <mxPoint x="205.25" y="1070.5454452977035" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="_HwvskmC5715pFHza_w_-1" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=Helvetica;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;" value="Rammer angrebet?" vertex="1">
           <mxGeometry height="80" width="100" x="155.25" y="956" as="geometry" />
         </mxCell>
-        <mxCell id="_HwvskmC5715pFHza_w_-5" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="_HwvskmC5715pFHza_w_-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.608;exitY=0.961;exitDx=0;exitDy=0;exitPerimeter=0;">
-          <mxGeometry relative="1" x="-0.4377" as="geometry">
-            <Array as="points">
-              <mxPoint x="381" y="1023.7" />
-              <mxPoint x="381" y="1181" />
-            </Array>
-            <mxPoint x="398.3000000000002" y="1017" as="sourcePoint" />
-            <mxPoint x="273.67" y="1181" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="_HwvskmC5715pFHza_w_-3" parent="WIyWlLk6GJQsqaUBKTNV-1" style="text;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="Nej" vertex="1">
           <mxGeometry height="37" width="46" x="263.25" y="956" as="geometry" />
+        </mxCell>
+        <mxCell id="Abg6cWPNDj2tzXurMZQ9-6" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="_HwvskmC5715pFHza_w_-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="YHI5XGM9PlB87BFGdOy--80">
+          <mxGeometry relative="1" x="-0.3732" as="geometry">
+            <Array as="points">
+              <mxPoint x="483.3" y="996" />
+              <mxPoint x="483.3" y="1296.6" />
+            </Array>
+            <mxPoint x="477.84848484848453" y="1296.6060698538115" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="_HwvskmC5715pFHza_w_-6" parent="WIyWlLk6GJQsqaUBKTNV-1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Fortæl angrib ramte forbi" vertex="1">
           <mxGeometry height="60" width="120" x="324" y="966" as="geometry" />
         </mxCell>
         <mxCell id="_HwvskmC5715pFHza_w_-8" parent="WIyWlLk6GJQsqaUBKTNV-1" style="text;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="Ja" vertex="1">
           <mxGeometry height="37" width="46" x="212" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="Abg6cWPNDj2tzXurMZQ9-8" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="Abg6cWPNDj2tzXurMZQ9-0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" x="0.0173" as="geometry">
+            <mxPoint x="482.7" y="997.21" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Abg6cWPNDj2tzXurMZQ9-0" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="Sæt bloker til true" vertex="1">
+          <mxGeometry height="40" width="120" x="304" y="741" as="geometry" />
+        </mxCell>
+        <mxCell id="Abg6cWPNDj2tzXurMZQ9-4" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="Abg6cWPNDj2tzXurMZQ9-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Abg6cWPNDj2tzXurMZQ9-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="293.6060513583095" y="1115" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Abg6cWPNDj2tzXurMZQ9-5" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="Abg6cWPNDj2tzXurMZQ9-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="YHI5XGM9PlB87BFGdOy--78">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Abg6cWPNDj2tzXurMZQ9-1" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rhombus;whiteSpace=wrap;html=1;shadow=0;fontFamily=Helvetica;fontSize=12;align=center;strokeWidth=1;spacing=6;spacingTop=-4;" value="Modstander blokerer?" vertex="1">
+          <mxGeometry height="80" width="100" x="155.25" y="1075" as="geometry" />
+        </mxCell>
+        <mxCell id="Abg6cWPNDj2tzXurMZQ9-7" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="Abg6cWPNDj2tzXurMZQ9-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="483.3" y="1115" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Abg6cWPNDj2tzXurMZQ9-3" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" value="60% af damage" vertex="1">
+          <mxGeometry height="40" width="120" x="301.25" y="1095" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
