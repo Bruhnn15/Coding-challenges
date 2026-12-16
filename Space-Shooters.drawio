@@ -1,0 +1,85 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Side-1" id="ot_JddJI8a6doTxGsVqu">
+    <mxGraphModel dx="1256" dy="643" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="RnuiWXGnNC5IwCk45sSe-2" edge="1" parent="1" source="RnuiWXGnNC5IwCk45sSe-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="390" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RnuiWXGnNC5IwCk45sSe-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Opret object" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="RnuiWXGnNC5IwCk45sSe-4" edge="1" parent="1" source="RnuiWXGnNC5IwCk45sSe-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="510" y="445" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RnuiWXGnNC5IwCk45sSe-9" edge="1" parent="1" source="RnuiWXGnNC5IwCk45sSe-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="RnuiWXGnNC5IwCk45sSe-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RnuiWXGnNC5IwCk45sSe-3" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Selve skabelonen?" vertex="1">
+          <mxGeometry height="70" width="140" x="320" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="RnuiWXGnNC5IwCk45sSe-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ja" vertex="1">
+          <mxGeometry height="30" width="60" x="450" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="RnuiWXGnNC5IwCk45sSe-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Fejl&lt;div&gt;Kun en tegning&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="510" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="RnuiWXGnNC5IwCk45sSe-13" edge="1" parent="1" source="RnuiWXGnNC5IwCk45sSe-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="390" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RnuiWXGnNC5IwCk45sSe-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="New Asteroid" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="RnuiWXGnNC5IwCk45sSe-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Nej, fx en asteroid" vertex="1">
+          <mxGeometry height="30" width="60" x="390" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="RnuiWXGnNC5IwCk45sSe-18" edge="1" parent="1" source="RnuiWXGnNC5IwCk45sSe-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="RnuiWXGnNC5IwCk45sSe-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RnuiWXGnNC5IwCk45sSe-19" edge="1" parent="1" source="RnuiWXGnNC5IwCk45sSe-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="RnuiWXGnNC5IwCk45sSe-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RnuiWXGnNC5IwCk45sSe-20" edge="1" parent="1" source="RnuiWXGnNC5IwCk45sSe-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="RnuiWXGnNC5IwCk45sSe-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RnuiWXGnNC5IwCk45sSe-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="GIv den startværdier" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="RnuiWXGnNC5IwCk45sSe-23" edge="1" parent="1" source="RnuiWXGnNC5IwCk45sSe-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="RnuiWXGnNC5IwCk45sSe-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RnuiWXGnNC5IwCk45sSe-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Liv (Heath)" vertex="1">
+          <mxGeometry height="60" width="120" x="190" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="RnuiWXGnNC5IwCk45sSe-25" edge="1" parent="1" source="RnuiWXGnNC5IwCk45sSe-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="RnuiWXGnNC5IwCk45sSe-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RnuiWXGnNC5IwCk45sSe-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Plads (X,Y)" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="RnuiWXGnNC5IwCk45sSe-27" edge="1" parent="1" source="RnuiWXGnNC5IwCk45sSe-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="RnuiWXGnNC5IwCk45sSe-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RnuiWXGnNC5IwCk45sSe-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Update" vertex="1">
+          <mxGeometry height="60" width="120" x="470" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="RnuiWXGnNC5IwCk45sSe-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Fra 0 - 100" vertex="1">
+          <mxGeometry height="60" width="120" x="190" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="RnuiWXGnNC5IwCk45sSe-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Skift X og Y" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="RnuiWXGnNC5IwCk45sSe-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Skriv i konsollen" vertex="1">
+          <mxGeometry height="60" width="120" x="470" y="900" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
