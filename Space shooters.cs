@@ -60,7 +60,7 @@ class Asteroid : GameObject
     }
 }
 
-//Typer af GameObject
+//Typer af GameObject - step-3
 abstract class Player : GameObject
 {
     public int score {get; private set; } = 0;
@@ -89,6 +89,34 @@ abstract class Collectible : GameObject
     }
 }
 
+//Typer af GameObject step-4
+class PlayerShip : Player
+{
+    public PlayerShip(string name) : base(name) { }
+    public override void Update()
+    {
+        Console.WriteLine("Updating " + Name);
+        Console.WriteLine(Name + " waits for input");
+    }
+}
+class EnemyUfo : Enemy
+{
+    public EnemyUfo(string name) : base(name, 20) { }
+    public override void Update()
+    {
+        Console.WriteLine("Updating " + Name);
+        Console.WriteLine(Name + " hunts the player");
+    }
+}
+class PowerUp : Collectible
+{
+    public PowerUp(string name) : base(name) { }
+    public override void Update()
+    {
+        Console.WriteLine("Updating " + Name);
+        Console.WriteLine(Name + " glows");
+    }
+}
 class Game
 {
     private List<GameObject> objects = new();
@@ -111,8 +139,13 @@ class Program
     static void Main()
     {
         Game game = new Game();
-        game.Add(new Asteroid("Asteroid 1"));
-        game.Add(new Asteroid("Asteroid 2"));
+        PlayerShip ship = new PlayerShip("Hero");
+        EnemyUfo ufo = new EnemyUfo("Ufo");
+        PowerUp power = new PowerUp("Shield");
+        
+        game.Add(ship);
+        game.Add(ufo);
+        game.Add(power);
 
         game.UpdateAll();
 
