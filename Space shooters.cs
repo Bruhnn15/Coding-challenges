@@ -1,3 +1,6 @@
+using System.Drawing;
+using System.Reflection;
+using System.Reflection.Metadata.Ecma335;
 using System.Security.Cryptography;
 
 abstract class GameObject
@@ -54,6 +57,35 @@ class Asteroid : GameObject
     public override void Update()
     {
         Console.WriteLine("Updating " + Name);
+    }
+}
+
+//Typer af GameObject
+abstract class Player : GameObject
+{
+    public int score {get; private set; } = 0;
+    public Player(string name) : base(name) {}
+
+    public void AddScore(int points)
+    {
+        if (points < 0) return;
+        score += points;
+    }
+}
+abstract class Enemy : GameObject
+{
+    public int Damage {get; }
+
+    public Enemy(string name, int damage) : base(name)
+    {
+        Damage = damage;
+    }
+}
+abstract class Collectible : GameObject
+{
+    public Collectible(string name) : base(name)
+    {
+        
     }
 }
 
