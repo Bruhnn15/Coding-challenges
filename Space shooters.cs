@@ -2,11 +2,11 @@ using System.Security.Cryptography;
 
 abstract class GameObject
 {
-    public string Name { get; } 
+    public string Name { get; }
     public int Health { get; protected set;} = 100;
     private int y = 0;
     private int x = 0;
-    
+
     public abstract void Update();
 
     public GameObject(string name)
@@ -15,17 +15,17 @@ abstract class GameObject
     }
     public void TakeDamage(int amount)
     {
-        if (amount < 0) 
+        if (amount < 0)
         {
             Console.WriteLine("Damage cannot be negative");
             return;
         }
         Health -= amount;
-        if (Health < 0) Health = 0; 
+        if (Health < 0) Health = 0;
     }
     public void Heal(int amount)
     {
-        if (amount > 100) 
+        if (amount < 0)
         {
             Console.WriteLine("Heal cannot be negative");
             return;
@@ -45,7 +45,7 @@ abstract class GameObject
         y = newY;
     }
 
-    
+
 }
 
 class Asteroid : GameObject
@@ -57,16 +57,37 @@ class Asteroid : GameObject
     }
 }
 
+class Game
+{
+    private List<GameObject> objects = new();
+
+    public void Add(GameObject obj)
+    {
+        objects.Add(obj);
+    }
+    public void UpdateAll()
+    {
+        foreach (GameObject obj in objects)
+        {
+            obj.Update();
+        }
+    }
+
+}
 class Program
 {
-    static void Main(string[] args)
+    static void Main()
     {
-        Asteroid asteroid = new ("Rock");
-        asteroid.Update();
+        Game game = new Game();
+        game.Add(new Asteroid("Asteroid 1"));
+        game.Add(new Asteroid("Asteroid 2"));
 
-        asteroid.TakeDamage(50);
-        Console.WriteLine(asteroid.Health);
-        asteroid.Heal(-50);
-        Console.WriteLine(asteroid.Health);
+        game.UpdateAll();
+
+        // asteroid.TakeDamage(50);
+        // Console.WriteLine(asteroid.Health);
+        // asteroid.Heal(-50);
+        // Console.WriteLine(asteroid.Health);
+        // asteroid.MoveTo(5, 10);
     }
 }
