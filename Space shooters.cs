@@ -3,18 +3,64 @@ using System.Reflection;
 using System.Reflection.Metadata.Ecma335;
 using System.Security.Cryptography;
 
+//    2 - Interfaces that control the weapons on the Playership
+interface IComponent
+{
+    void Update();
+}
+interface IWeapons : IComponent
+{
+    void Fire();
+    
+}
+class Laser : IWeapons
+{
+    public void Update()
+    {
+        Fire();
+    }
+    public void Fire()
+    {
+        Console.WriteLine("Laser fires a beam");
+    }
+}
+class Missile : IWeapons
+{
+    public void Update()
+    {
+        Fire();
+    }
+    public void Fire()
+    {
+        Console.WriteLine("Missile launched");
+    }
+
+}
 abstract class GameObject
 {
     public string Name { get; }
     public int Health { get; protected set;} = 100;
     private int y = 0;
     private int x = 0;
+    private List<IComponent> components = new();
 
     public abstract void Update();
 
     public GameObject(string name)
     {
         Name = name;
+    }
+
+    public void AddComponenttype(IComponent component)
+    {
+        components.Add(component);
+    }
+    protected void UpdateComponent()
+    {
+        foreach (IComponent component in components)
+        {
+            component.Update();
+        }
     }
     public void TakeDamage(int amount)
     {
@@ -92,12 +138,18 @@ abstract class Collectible : GameObject
 //Typer af GameObject step-4
 class PlayerShip : Player
 {
-    public PlayerShip(string name) : base(name) { }
+    public PlayerShip(string name) : base(name)
+    {
+        AddComponenttype(new Laser());
+        AddComponenttype(new Missile());
+    }
     public override void Update()
     {
         Console.WriteLine("Updating " + Name);
         Console.WriteLine(Name + " waits for input");
+        UpdateComponent();
     }
+    
 }
 class EnemyUfo : Enemy
 {
